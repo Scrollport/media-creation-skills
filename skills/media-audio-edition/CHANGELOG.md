@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.0.2 — 2026-12-23
+
+Review renewed with a new live episode, including the captioned clip, which the October
+machine couldn't render. The intro and outro music is now set 1.5 LU below the speech
+instead of 2: both verification episodes had measured it close to the 3 LU limit. The
+workflow, tools and prices are unchanged.
+
 ## 5.0.1 — 2026-11-09
 
 Wording only. The approval message now says what leaves the computer: only the approved
