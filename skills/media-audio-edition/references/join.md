@@ -23,13 +23,13 @@ Play them in this order: …". Loudness: not measured. Clip: skipped.
    ffmpeg -hide_banner -nostats -i work/speech.wav -af ebur128=framelog=quiet -f null -
    ```
 
-3. Trim the music to a 5-second sting set 2 LU below the speech level (speech at
-   −16.2 LUFS gives I=-18.2 below), then check its length: 4.9–5.1 seconds. When reusing,
+3. Trim the music to a 5-second sting set 1.5 LU below the speech level (speech at
+   −16.2 LUFS gives I=-17.7 below), then check its length: 4.9–5.1 seconds. When reusing,
    use podcast/sting-raw.mp3 as the input. If the music came back shorter than 5 seconds,
    keep its length, start the fade 0.6 seconds before its end, and report the real length.
 
    ```
-   ffmpeg -y -v error -i work/sting-raw.mp3 -af "atrim=0:5,afade=t=out:st=4.4:d=0.6,loudnorm=I=-18.2:TP=-2:LRA=7" -ar 44100 -ac 2 -c:a pcm_s16le work/sting-5s.wav
+   ffmpeg -y -v error -i work/sting-raw.mp3 -af "atrim=0:5,afade=t=out:st=4.4:d=0.6,loudnorm=I=-17.7:TP=-2:LRA=7" -ar 44100 -ac 2 -c:a pcm_s16le work/sting-5s.wav
    ffprobe -v error -show_entries format=duration -of csv=p=0 work/sting-5s.wav
    ```
 

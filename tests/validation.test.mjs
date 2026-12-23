@@ -196,9 +196,9 @@ test("Blog Post to Podcast gates spend on one approval and checks its audio", ()
   assert(text.includes("an ending never stops the episode") && text.includes("Listen closely at"));
   assert(!text.includes("below −40 dB for the last 50 ms"), "the old hard-stop ending rule is gone");
   assert(!/matched its text/i.test(text) && text.includes("it can't tell which words were read"));
-  // The sting is trimmed, checked and set 2 LU under the measured speech; the joins re-encode.
+  // The sting is trimmed, checked and set 1.5 LU under the measured speech; the joins re-encode.
   assert(text.includes('"music_length_ms": 7000') && text.includes("atrim=0:5"));
-  assert(text.includes("2 LU below the speech level") && text.includes("1 to 3 LU below the speech level"));
+  assert(text.includes("1.5 LU below the speech level") && text.includes("1 to 3 LU below the speech level"));
   assert(text.includes("-f concat") && text.includes("libmp3lame") && text.includes("I=-16") && text.includes("ebur128"));
   // A lost response is retried without paying twice; a deliberate repeat is explicit.
   assert(text.includes("without `--new`") && text.includes("idempotency_key"));

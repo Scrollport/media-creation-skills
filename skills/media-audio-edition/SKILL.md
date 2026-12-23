@@ -55,7 +55,7 @@ voices, model and saved intro music (podcast/sting-raw.mp3), which needs no musi
 Scrollport control tools: `search_tools`, `inspect_tool`, `run_tool`, `get_run` and
 `get_wallet`, through the CLI (`scrollport <tool> … --json`), MCP or HTTP.
 
-Catalog tools this Skill uses, as inspected on 14 October 2026:
+Catalog tools this Skill uses, as inspected on 23 December 2026:
 
 | Job | Tool | List price | Limits |
 | --- | --- | --- | --- |
@@ -266,7 +266,7 @@ music included, before the re-take. The fast model roughly halves the speech par
 
 Work out the typical spend too: speech at list price × the share it has recently settled at,
 plus the music at list price. The share is in podcast/show.json after an earlier episode;
-otherwise use 0.22, which Eleven v3 settled at in October 2026 (its estimate at the start of
+otherwise use 0.22, which Eleven v3 settled at in late 2026 (its estimate at the start of
 a run was about 0.28 of list). Lead with the typical spend, rounded to the nearest cent,
 then the maximum: "about $0.15, at most $0.85". For another model with no saved share, give
 the maximum alone. Never lower the maximum because of the typical spend.
@@ -391,7 +391,7 @@ If the music fails twice (failed runs aren't charged), ask whether to finish wit
 ## 7. Join, trim and check (free)
 
 Follow [the join steps](references/join.md): fade and pad every part, join the speech with
-0.6-second gaps at −16 LUFS and measure it, trim the music to a 5-second sting 2 LU below the
+0.6-second gaps at −16 LUFS and measure it, trim the music to a 5-second sting 1.5 LU below the
 speech level, put the sting before and after the speech, and check that every part is there
 once, in order, that the lengths add up, that the episode plays through, and that its
 loudness is −16 LUFS (±1) with both stings 1 to 3 LU below the speech level. Without ffmpeg,

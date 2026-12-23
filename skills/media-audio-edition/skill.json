@@ -3,7 +3,7 @@
   "schema_version": 2,
   "id": "media-audio-edition",
   "title": "Blog Post to Podcast",
-  "version": "5.0.1",
+  "version": "5.0.2",
   "status": "verified",
   "customer_proven": false,
   "summary": "Approve one outline and script, and get your post back as a podcast episode two AI hosts talk through, with intro music, a transcript, show notes, a LinkedIn post and an optional 45-second clip.",
@@ -82,7 +82,7 @@
     "currency": "USD",
     "model": "Speech is charged per character and the intro music per minute, at the prices Scrollport shows just before the quote. Writing the script, joining, loudness, the transcript, show notes, LinkedIn post and clip happen on your computer at no cost.",
     "trial_safe_max_usd": "0.600000",
-    "notes": "At list prices inspected on 14 October 2026 (expressive voice $0.14 per 1,000 characters, fast voice $0.07, music $0.21 per minute), 90 seconds of speech plans to about $0.20 and five minutes to about $0.60; the approved maximum adds a re-take of the longest part. Eleven v3 has settled at about 22% of its list price, so a five-minute episode typically costs about $0.12 to $0.15 (the 14 October verification episode, 5:01, cost $0.12), and a saved intro sting needs no new music. Trial-safe: a two-minute brief (at most 1,900 characters of speech and one 7-second music request) stays within $0.60, re-take included."
+    "notes": "At list prices inspected on 23 December 2026 (expressive voice $0.14 per 1,000 characters, fast voice $0.07, music $0.21 per minute), 90 seconds of speech plans to about $0.20 and five minutes to about $0.60; the approved maximum adds a re-take of the longest part. Eleven v3 has settled at about 22% of its list price, so a five-minute episode typically costs about $0.12 to $0.15 (two verification episodes, 5:01 and 4:35, cost $0.12 with a saved intro sting and $0.14 with new music). Trial-safe: a two-minute brief (at most 1,900 characters of speech and one 7-second music request) stays within $0.60, re-take included."
   },
   "approvals": [
     "Approve the outline, script, voices and maximum cost, shown together in one message, before any paid run; the approval time is recorded before the first run",
@@ -97,8 +97,8 @@
     "An ffmpeg build with the subtitles and showwaves filters and libx264 for the optional clip"
   ],
   "evidence": {
-    "verified_at": "2026-10-14",
-    "review_due_at": "2026-11-13",
-    "summary_path": "evidence/2026-10-14-v5-verification.md"
+    "verified_at": "2026-12-23",
+    "review_due_at": "2027-01-22",
+    "summary_path": "evidence/2026-12-23-reverification.md"
   }
 }
